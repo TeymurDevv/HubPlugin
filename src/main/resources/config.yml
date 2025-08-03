@@ -1,0 +1,164 @@
+# ============================
+# HubPlugin Configuration
+# Developed by Teymur
+# ============================
+#
+# === Spawn Point ===
+spawn:
+  world: world
+  x: -21.809587149265035
+  y: 70.0
+  z: 0.9520790500899585
+  yaw: -176.09995
+  pitch: 40.05001
+join-message: '&a%player_name% joined the hub!'
+quit-message: '&c%player_name% left the hub.'
+welcome-title: '&eWelcome to the &6Hub'
+welcome-subtitle: '&7Glad to see you, &b%player_name%&7!'
+spawn-sound: ENDERMAN_TELEPORT
+launchpad-sound: BLAZE_HIT
+launchpad:
+  enabled: true
+  block: GOLD_BLOCK
+  strength: 1.5
+prevent-fall-damage: true
+prevent-hunger-loss: true
+force-adventure-mode: true
+region-protect: true
+hub-pvp-enabled: false
+no-permission: '&cYou don''t have permission to do that.'
+config-reloaded: '&aHub configuration reloaded.'
+spawn-set: '&aSpawn location saved!'
+spawn-teleported: '&aTeleported to spawn.'
+developer-info: '&bHubPlugin &7developed by &bTeymur'
+always-day-clear-weather: true
+afk-kick-enabled: true
+afk-kick-time-seconds: 300
+afk-kick-message: '&cYou have been kicked for being AFK too long.'
+double-jump:
+  enabled: true
+  strength: 1.2
+  sound: BAT_TAKEOFF
+  cooldown-seconds: 3
+anti-void-message: '&cYou were saved from falling into the void!'
+anti-void-enabled: true
+anti-void-y-threshold: 0
+chat:
+  format: '&7[&r%vault_prefix%%player_name%&7]: &f%message%'
+  enabled: true
+  mute-message: '&cChat is currently muted.'
+  toggled-off-message: '&eYou have toggled off the chat.'
+  toggled-on-message: '&aYou have toggled on the chat.'
+  cleared-message: '&cChat was cleared by an admin.'
+  mob-spawn-prevention:
+    enabled: true
+
+
+hub-items:
+  - material: COMPASS
+    name: "&aServer Selector"
+    slot: 0
+  - material: SLIME_BALL
+    name: "&eToggle Players"
+    slot: 8
+  - material: PAPER
+    name: "&bHub Info"
+    slot: 5
+
+
+server-selector:
+  title: "&8\xe2\u017e\xa4 &6Server Selector"
+  size: 54
+  filler-material: STAINED_GLASS_PANE
+  filler-data: 15
+  items:
+    skyblock:
+      slot: 10
+      material: GRASS
+      name: '&aSkyBlock'
+      lore:
+        - '&7Build your island from nothing.'
+        - '&7Progress and become rich!'
+        - ''
+        - '&eClick to join!'
+      command: server skyblock
+    kitpvp:
+      slot: 12
+      material: IRON_SWORD
+      name: '&cKitPvP'
+      lore:
+        - '&7Fast-paced PvP battles.'
+        - '&7Choose your kit and fight!'
+        - ''
+        - '&eClick to join!'
+      command: server kitpvp
+    prison:
+      slot: 14
+      material: IRON_PICKAXE
+      name: '&bPrison'
+      lore:
+        - '&7Mine, rank up, and escape prison!'
+        - '&7Challenge the economy.'
+        - ''
+        - '&eClick to join!'
+      command: server prison
+    factions:
+      slot: 16
+      material: TNT
+      name: '&4Factions'
+      lore:
+        - '&7Form a faction, raid, dominate.'
+        - '&7Survival with danger!'
+        - ''
+        - '&eClick to join!'
+      command: server factions
+    creative:
+      slot: 28
+      material: BRICK
+      name: '&dCreative'
+      lore:
+        - '&7Claim your plot and build freely.'
+        - '&7WorldEdit supported!'
+        - ''
+        - '&eClick to join!'
+      command: server creative
+    survival:
+      slot: 30
+      material: OAK_LOG
+      name: '&2Survival'
+      lore:
+        - '&7Classic survival gameplay.'
+        - '&7With land protection.'
+        - ''
+        - '&eClick to join!'
+      command: server survival
+    events:
+      slot: 32
+      material: FIREWORK
+      name: '&6Events'
+      lore:
+        - '&7Join special server-wide events.'
+        - '&7Parkour, PvP, Drops & more!'
+        - ''
+        - '&eClick to join!'
+      command: server events
+    bedwars:
+      slot: 34
+      material: BED
+      name: '&5BedWars'
+      lore:
+        - '&7Protect your bed, destroy others!'
+        - '&7Fast-paced team PvP!'
+        - ''
+        - '&eClick to join!'
+      command: server bedwars
+    lobby:
+      slot: 49
+      material: NETHER_STAR
+      name: '&fReturn to Lobby'
+      lore:
+        - '&7Go back to the main hub.'
+        - ''
+        - '&eClick to return.'
+      command: server lobby
+config-version: 1.1

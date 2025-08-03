@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="HubPlugin">
+    <output-path>$PROJECT_DIR$/../../server/plugins</output-path>
+    <root id="archive" name="HubPlugin.jar">
+      <element id="module-output" name="HubPlugin" />
+    </root>
+  </artifact>
+</component>

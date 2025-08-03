@@ -1,0 +1,74 @@
+depend: [Vault, PlaceholderAPI]
+name: HubPlugin
+main: dev.teymur.HubPlugin
+version: 1.0
+author: Teymur
+description: A lightweight hub plugin with spawn system, PvP control, and more.
+website: https://yourwebsite.com
+
+commands:
+  setspawn:
+    description: Set the server spawn location.
+    usage: /setspawn
+    permission: hub.setspawn
+
+  spawn:
+    description: Teleport to the server spawn.
+    usage: /spawn
+    permission: hub.spawn
+
+  hp:
+    description: HubPlugin main command (/hp or /hp reload).
+    usage: /hp [reload]
+    aliases: [hub]
+    permission: hub.hp
+
+  chat:
+    description: Base chat command
+    aliases: [ch]
+
+  chattoggle:
+    description: Toggle public chat on/off for yourself.
+    usage: /chattoggle
+    permission: hub.chattoggle
+
+  chatmute:
+    description: Mute or unmute the global chat.
+    usage: /chatmute
+    permission: hub.chatmute
+
+  chatclear:
+    description: Clears the chat for all players.
+    usage: /chatclear
+    permission: hub.chatclear
+
+
+permissions:
+  hub.setspawn:
+    description: Allows setting the spawn location.
+    default: op
+
+  hub.spawn:
+    description: Allows teleporting to the spawn location.
+    default: true
+
+  hub.hp:
+    description: Access to /hp base command.
+    default: true
+
+  hub.reload:
+    description: Allows reloading the plugin configuration.
+    default: op
+
+  hub.chattoggle:
+    description: Allows toggling your own chat visibility.
+    default: true
+
+  hub.chatmute:
+    description: Allows muting/unmuting chat globally.
+    default: op
+
+  hub.chatclear:
+    description: Allows clearing chat for all players.
+    default: op
+
